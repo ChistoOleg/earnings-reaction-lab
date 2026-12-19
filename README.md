@@ -1,5 +1,7 @@
 # Earnings Reaction Lab
 
+[![CI](https://github.com/ChistoOleg/earnings-reaction-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/ChistoOleg/earnings-reaction-lab/actions/workflows/ci.yml)
+
 Meta beats earnings and the stock falls 7%. In the same season Shopify beats by a
 similar margin and rises 5%. This project asks why the same headline can produce
 opposite reactions. It looks at 48,056 earnings announcements from 730 S&P 500
